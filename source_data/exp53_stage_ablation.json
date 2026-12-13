@@ -1,0 +1,81 @@
+{
+  "vsi_stage_ablation": {
+    "TrackB_32B": {
+      "status_counts": {
+        "DIR:ADOPTED_OK": 697,
+        "DIR:BOUNDARY_AMBIGUOUS": 45,
+        "DIR:ENTITY_ABSENT": 226,
+        "DIST:ADOPTED_OK": 393,
+        "DIST:AMBIGUOUS_MARGIN": 46,
+        "DIST:ENTITY_ABSENT": 271
+      },
+      "missing_entity_total": 497,
+      "geom_margin_abstained_total": 91,
+      "geom_margin_dir": {
+        "n": 45,
+        "by_status": {
+          "DIR:BOUNDARY_AMBIGUOUS": 45
+        },
+        "forced_correct": 30,
+        "forced_acc_pct": 66.67,
+        "nat16_correct": 25,
+        "nat16_acc_pct": 55.56
+      },
+      "geom_margin_dist": {
+        "n": 46,
+        "forced_correct": 24,
+        "forced_acc_pct": 52.17,
+        "nat16_correct": 24,
+        "nat16_acc_pct": 52.17
+      },
+      "geom_margin_combined": {
+        "n": 91,
+        "forced_correct": 54,
+        "forced_acc_pct": 59.34,
+        "nat16_correct": 49,
+        "nat16_acc_pct": 53.85
+      }
+    },
+    "TrackA_8B": {
+      "status_counts": {
+        "DIR:ADOPTED_OK": 699,
+        "DIR:BOUNDARY_AMBIGUOUS": 50,
+        "DIR:ENTITY_ABSENT": 210,
+        "DIR:HEADING_DEGENERATE": 5,
+        "DIR:ORIGIN_COINCIDENT": 4,
+        "DIST:ADOPTED_OK": 388,
+        "DIST:AMBIGUOUS_MARGIN": 37,
+        "DIST:ENTITY_ABSENT": 285
+      },
+      "missing_entity_total": 495,
+      "geom_margin_abstained_total": 96,
+      "geom_margin_dir": {
+        "n": 59,
+        "by_status": {
+          "DIR:BOUNDARY_AMBIGUOUS": 50,
+          "DIR:ORIGIN_COINCIDENT": 4,
+          "DIR:HEADING_DEGENERATE": 5
+        },
+        "forced_correct": 33,
+        "forced_acc_pct": 55.93,
+        "nat16_correct": 34,
+        "nat16_acc_pct": 57.63
+      },
+      "geom_margin_dist": {
+        "n": 37,
+        "forced_correct": 14,
+        "forced_acc_pct": 37.84,
+        "nat16_correct": 10,
+        "nat16_acc_pct": 27.03
+      },
+      "geom_margin_combined": {
+        "n": 96,
+        "forced_correct": 47,
+        "forced_acc_pct": 48.96,
+        "nat16_correct": 44,
+        "nat16_acc_pct": 45.83
+      }
+    }
+  },
+  "elapsed_sec": 954.44
+}

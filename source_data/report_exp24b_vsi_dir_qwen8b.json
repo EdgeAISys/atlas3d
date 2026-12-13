@@ -1,0 +1,116 @@
+{
+  "model": "Qwen3-VL-8B",
+  "n_queries": 167,
+  "n_videos": 36,
+  "arms": {
+    "SOLVER_TRACKB": {
+      "n": 167,
+      "correct": 122,
+      "micro_pct": 73.05
+    },
+    "D1_NATIVE_COT": {
+      "n": 167,
+      "correct": 80,
+      "micro_pct": 47.9,
+      "macro_pct": 48.56,
+      "solver_macro_pct": 74.26,
+      "delta_macro_pp": 25.69,
+      "p2_csf": 0.0004999950000499995,
+      "by_domain": {
+        "arkitscenes": {
+          "n": 60,
+          "solver_pct": 75.0,
+          "arm_pct": 45.0
+        },
+        "scannet": {
+          "n": 57,
+          "solver_pct": 75.44,
+          "arm_pct": 52.63
+        },
+        "scannetpp": {
+          "n": 50,
+          "solver_pct": 68.0,
+          "arm_pct": 46.0
+        }
+      }
+    },
+    "D1_SPEC_COT": {
+      "n": 167,
+      "correct": 70,
+      "micro_pct": 41.92,
+      "macro_pct": 43.38,
+      "solver_macro_pct": 74.26,
+      "delta_macro_pp": 30.88,
+      "p2_csf": 0.0002899971000289997,
+      "by_domain": {
+        "arkitscenes": {
+          "n": 60,
+          "solver_pct": 75.0,
+          "arm_pct": 31.67
+        },
+        "scannet": {
+          "n": 57,
+          "solver_pct": 75.44,
+          "arm_pct": 52.63
+        },
+        "scannetpp": {
+          "n": 50,
+          "solver_pct": 68.0,
+          "arm_pct": 42.0
+        }
+      }
+    },
+    "D1_UNPROJ_COT": {
+      "n": 167,
+      "correct": 67,
+      "micro_pct": 40.12,
+      "macro_pct": 41.34,
+      "solver_macro_pct": 74.26,
+      "delta_macro_pp": 32.92,
+      "p2_csf": 0.00016999830001699983,
+      "by_domain": {
+        "arkitscenes": {
+          "n": 60,
+          "solver_pct": 75.0,
+          "arm_pct": 30.0
+        },
+        "scannet": {
+          "n": 57,
+          "solver_pct": 75.44,
+          "arm_pct": 43.86
+        },
+        "scannetpp": {
+          "n": 50,
+          "solver_pct": 68.0,
+          "arm_pct": 48.0
+        }
+      }
+    },
+    "D3_2TURN_MCP_GETTER": {
+      "n": 167,
+      "correct": 70,
+      "micro_pct": 41.92,
+      "macro_pct": 41.76,
+      "solver_macro_pct": 74.26,
+      "delta_macro_pp": 32.5,
+      "p2_csf": 0.00012999870001299986,
+      "by_domain": {
+        "arkitscenes": {
+          "n": 60,
+          "solver_pct": 75.0,
+          "arm_pct": 40.0
+        },
+        "scannet": {
+          "n": 57,
+          "solver_pct": 75.44,
+          "arm_pct": 49.12
+        },
+        "scannetpp": {
+          "n": 50,
+          "solver_pct": 68.0,
+          "arm_pct": 36.0
+        }
+      }
+    }
+  }
+}

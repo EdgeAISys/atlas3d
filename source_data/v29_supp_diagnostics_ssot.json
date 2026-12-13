@@ -1,0 +1,141 @@
+{
+  "metrics_macros": [
+    ["totalEvaluatedRows", "17,926"],
+    ["vggtSecPerVideo", "2.35"],
+    ["vggtPeakGiB", "8.64"],
+    ["dsrNatFourB", "51.87\\%"],
+    ["dsrSolFourB", "63.06\\%"],
+    ["dsrNatEightB", "53.36\\%"],
+    ["dsrSolEightB", "63.85\\%"],
+    ["dsrNatThirtyTwoB", "57.28\\%"],
+    ["dsrSolThirtyTwoB", "65.60\\%"],
+    ["vsiFourBAdoptedNat", "43.42\\%"],
+    ["vsiFourBAdoptedSpec", "44.25\\%"],
+    ["vsiEightBAdoptedNat", "48.76\\%"],
+    ["vsiEightBAdoptedSpec", "47.47\\%"],
+    ["vsiThirtyTwoBAdoptedNat", "51.61\\%"],
+    ["vsiThirtyTwoBAdoptedSpec", "52.62\\%"],
+    ["vsiTrackAAdoptedSol", "65.50\\%"],
+    ["vsiTrackBAll", "59.27\\%"],
+    ["vsiTrackBSimThree", "60.85\\%"],
+    ["vsiTrackBAdopted", "68.07\\%"],
+    ["vsiGuardAdopted", "71.01\\%"],
+    ["vsiWaterfallTotal", "+9.06~pp"],
+    ["vsiKSixteenNatSimThree", "57.21\\%"],
+    ["vsiKSixteenSpecSimThree", "56.38\\%"],
+    ["vsiKSixteenTrackBSimThree", "61.80\\%"],
+    ["vsiNatThirtyTwoAllMacro", "57.38\\%"],
+    ["vsiVggtAllMacro", "59.52\\%"],
+    ["vsiMAUncertAllMicro", "54.78\\%"],
+    ["vsiMAUncertAllMacro", "53.49\\%"],
+    ["vsiMASimThreeOnlyAllMicro", "59.07\\%"],
+    ["vsiMASimThreeOnlyAllMacro", "59.80\\%"],
+    ["vsiMASimVsUncertMacroPp", "+6.31~pp"],
+    ["vsiMASimVsUncertMicroPp", "+4.29~pp"],
+    ["vsiMASimVsUncertP", "$\\widehat{p}{=}5.0\\times 10^{-5}$"],
+    ["vsiMAObjSizeOverPct", "69.0\\%"],
+    ["vsiMANativeObjSize", "71.82\\%"],
+    ["vsiMAObjSizeGateP", "$\\widehat{p}{=}5.0\\times 10^{-5}$"]
+  ],
+  "tab_s2_ast_rewrite": {
+    "panel_ab_rows": [
+      {"suite": "MMSI Orig (100)", "lex": "62.00\\%", "vlm_op": "78.00\\%", "vlm_ast": "55.00\\%", "csem": "93.00\\%", "acc_csem": "59.14\\%", "method": "Native-Only (4B Nat.)", "orig": "38.50 / 40.00", "para": "38.50 / 40.00", "all": "38.50 / 40.00", "p": "--"},
+      {"suite": "MMSI Para (300)", "lex": "7.33\\%", "vlm_op": "89.00\\%", "vlm_ast": "68.67\\%", "csem": "93.67\\%", "acc_csem": "73.31\\%", "method": "Regex Parser (4B Nat.)", "orig": "60.56 / 59.00", "para": "38.50 / 40.00", "all": "44.01 / 44.75", "p": "--"},
+      {"suite": "3DSR Orig (100)", "lex": "100.00\\%", "vlm_op": "99.00\\%", "vlm_ast": "90.00\\%", "csem": "97.00\\%", "acc_csem": "92.78\\%", "method": "\\textbf{VLM Parser+$C_{\\mathrm{sem}}$} (4B Nat.)", "orig": "60.56 / 59.00", "para": "60.56 / 59.00", "all": "60.56 / 59.00", "p": "0.0005"},
+      {"suite": "3DSR Para (300)", "lex": "0.00\\%", "vlm_op": "94.33\\%", "vlm_ast": "82.00\\%", "csem": "98.33\\%", "acc_csem": "83.39\\%", "method": "Ref.~Canon.~AST (4B Nat.)", "orig": "60.56 / 59.00", "para": "60.56 / 59.00", "all": "60.56 / 59.00", "p": "--"},
+      {"suite": "VSI Orig (100)", "lex": "100.00\\%", "vlm_op": "100.00\\%", "vlm_ast": "100.00\\%", "csem": "100.00\\%", "acc_csem": "100.00\\%", "method": "Native-Only (32B $k{=}16$)", "orig": "57.98 / 57.00", "para": "57.98 / 57.00", "all": "57.98 / 57.00", "p": "--"},
+      {"suite": "VSI Para (300)", "lex": "0.00\\%", "vlm_op": "100.00\\%", "vlm_ast": "99.33\\%", "csem": "99.33\\%", "acc_csem": "100.00\\%", "method": "Regex Parser (32B $k{=}16$)", "orig": "68.78 / 66.00", "para": "57.98 / 57.00", "all": "60.68 / 59.25", "p": "--"},
+      {"suite": "Overall Orig (300)", "lex": "87.33\\%", "vlm_op": "\\textbf{92.33\\%}", "vlm_ast": "\\textbf{81.67\\%}", "csem": "96.67\\%", "acc_csem": "84.48\\%", "method": "\\textbf{VLM Parser+$C_{\\mathrm{sem}}$} (32B $k{=}16$)", "orig": "68.78 / 66.00", "para": "68.78 / 66.00", "all": "68.78 / 66.00", "p": "0.0151"},
+      {"suite": "Overall Para (900)", "lex": "2.44\\%", "vlm_op": "\\textbf{94.44\\%}", "vlm_ast": "\\textbf{83.33\\%}", "csem": "97.11\\%", "acc_csem": "85.81\\%", "method": "Ref.~Canon.~AST (32B $k{=}16$)", "orig": "68.78 / 66.00", "para": "68.78 / 66.00", "all": "68.78 / 66.00", "p": "--"}
+    ],
+    "panel_c_rows": [
+      {"method": "Native-Only (4B)", "orig": "40.00\\%", "para": "40.00\\%", "all": "40.00\\%", "adopt": "0.00\\%", "sol": "--", "delta": "--", "p_reg": "--", "p_nat": "--"},
+      {"method": "Regex Parser", "orig": "57.00\\%", "para": "41.33\\%", "all": "45.25\\%", "adopt": "5.67\\%", "sol": "41.18\\%", "delta": "--", "p_reg": "--", "p_nat": "--"},
+      {"method": "VLM Parser-4B+$C_{\\mathrm{sem}}$+$\\mathcal{L}_{\\mathrm{geo}}$", "orig": "52.00\\%", "para": "53.67\\%", "all": "53.25\\%", "adopt": "45.33\\%", "sol": "79.41\\%", "delta": "+12.34", "p_reg": "0.0002", "p_nat": "$2.9\\times 10^{-5}$"},
+      {"method": "VLM Parser-8B+$C_{\\mathrm{sem}}$+$\\mathcal{L}_{\\mathrm{geo}}$", "orig": "54.00\\%", "para": "56.33\\%", "all": "55.75\\%", "adopt": "48.67\\%", "sol": "80.14\\%", "delta": "+15.00", "p_reg": "$2.8\\times 10^{-5}$", "p_nat": "$7.6\\times 10^{-6}$"},
+      {"method": "\\textbf{VLM Parser-32B+$C_{\\mathrm{sem}}$+$\\mathcal{L}_{\\mathrm{geo}}$}", "orig": "57.00\\%", "para": "58.33\\%", "all": "58.00\\%", "adopt": "55.67\\%", "sol": "77.25\\%", "delta": "+17.00", "p_reg": "$4.8\\times 10^{-5}$", "p_nat": "$1.0\\times 10^{-5}$"},
+      {"method": "Reference Canonical AST", "orig": "59.00\\%", "para": "59.00\\%", "all": "59.00\\%", "adopt": "58.00\\%", "sol": "79.31\\%", "delta": "--", "p_reg": "--", "p_nat": "--"}
+    ]
+  },
+  "tab_s3_semantic_adv": [
+    {"parser": "Qwen3-VL-4B", "gate": "$C_{\\mathrm{sem}}$ (struct.)", "em": "76.33\\%", "pair": "67.33\\%", "swe": "59/300 (19.67\\%)", "abst": "4.00\\%", "role": "28.0\\%", "pol": "11.0\\%", "ref": "20.0\\%", "hl": false, "mid_after": false},
+    {"parser": "Qwen3-VL-4B", "gate": "$C_{\\mathrm{sem}},\\,\\log p{\\ge}{-}0.10$", "em": "69.33\\%", "pair": "58.67\\%", "swe": "47/300 (15.67\\%)", "abst": "15.00\\%", "role": "23.0\\%", "pol": "11.0\\%", "ref": "13.0\\%", "hl": false, "mid_after": false},
+    {"parser": "Qwen3-VL-4B", "gate": "\\textbf{$C_{\\mathrm{sem}}^+$ (pol.+RT)}", "em": "72.67\\%", "pair": "67.33\\%", "swe": "41/300 (13.67\\%)", "abst": "13.67\\%", "role": "14.0\\%", "pol": "11.0\\%", "ref": "16.0\\%", "hl": false, "mid_after": true},
+    {"parser": "Qwen3-VL-8B", "gate": "$C_{\\mathrm{sem}}$ (struct.)", "em": "77.67\\%", "pair": "72.00\\%", "swe": "57/300 (19.00\\%)", "abst": "3.33\\%", "role": "40.0\\%", "pol": "0.0\\%", "ref": "17.0\\%", "hl": false, "mid_after": false},
+    {"parser": "Qwen3-VL-8B", "gate": "$C_{\\mathrm{sem}},\\,\\log p{\\ge}{-}0.10$", "em": "68.33\\%", "pair": "62.67\\%", "swe": "24/300 (8.00\\%)", "abst": "23.67\\%", "role": "15.0\\%", "pol": "0.0\\%", "ref": "9.0\\%", "hl": false, "mid_after": false},
+    {"parser": "Qwen3-VL-8B", "gate": "\\textbf{$C_{\\mathrm{sem}}^+$ (pol.+RT)}", "em": "\\textbf{74.67\\%}", "pair": "67.33\\%", "swe": "\\textbf{17/300 (5.67\\%)}", "abst": "19.67\\%", "role": "4.0\\%", "pol": "0.0\\%", "ref": "13.0\\%", "hl": true, "mid_after": false}
+  ],
+  "tab_s4_frame_parity": [
+    {"cohort": "In-Scope (1,678 / 152v)", "nat16": "57.21\\%", "spec16": "56.38\\%", "vggt16": "\\textbf{60.67\\%}", "p": "0.067"},
+    {"cohort": "Adopted (1,057 / 128v)", "nat16": "60.36\\%", "spec16": "58.75\\%", "vggt16": "\\textbf{65.85\\%}", "p": "0.112"},
+    {"cohort": "Dir.~All (968 / 120v)", "nat16": "58.37\\%", "spec16": "56.71\\%", "vggt16": "\\textbf{66.94\\%}", "p": "0.0006"},
+    {"cohort": "Dir.~Adopted (679 / 99v)", "nat16": "60.97\\%", "spec16": "58.17\\%", "vggt16": "\\textbf{73.20\\%}", "p": "0.0034"},
+    {"cohort": "Dist.~All (710 / 110v)", "nat16": "55.63\\%", "spec16": "55.92\\%", "vggt16": "52.11\\%", "p": "0.987"},
+    {"cohort": "Dist.~Adopted (378 / 83v)", "nat16": "59.26\\%", "spec16": "59.79\\%", "vggt16": "52.65\\%", "p": "0.975"}
+  ],
+  "tab_s6_roll_pilot": [
+    {"factor": "Native Qwen3-VL-8B", "unrot": "51.54", "rot": "45.96", "d_ur": "--", "d_rn": "--", "p": "--", "mode": "8-frame global", "time": "0.426", "vram": "8832", "covis": "40.48"},
+    {"factor": "Solver (No Gravity)", "unrot": "55.00", "rot": "47.31", "d_ur": "+7.69", "d_rn": "--", "p": "0.0068", "mode": "16-frame global", "time": "0.909", "vram": "8832", "covis": "59.72"},
+    {"factor": "Fixed-Up Gravity", "unrot": "58.27", "rot": "48.85", "d_ur": "+9.42", "d_rn": "+2.88", "p": "0.0013", "mode": "32-frame global (Canonical)", "time": "2.311", "vram": "8832", "covis": "72.18"},
+    {"factor": "Unconstrained Manhattan", "unrot": "59.81", "rot": "47.31", "d_ur": "+12.50", "d_rn": "+1.35", "p": "$3.0\\times 10^{-5}$", "mode": "sliding-window (24/72 links fail)$^{\\ddagger}$", "time": "2.032", "vram": "8832", "covis": "71.64"},
+    {"factor": "Cone-$35^\\circ$ Manhattan", "unrot": "56.92", "rot": "48.27", "d_ur": "+8.65", "d_rn": "+2.31", "p": "0.0032", "mode": "", "time": "", "vram": "", "covis": ""}
+  ],
+  "tab_s7_ma_backbone": {
+    "sim3_rows": [
+      {"scale": "Qwen3-4B", "nat": "42.43", "vggt": "56.73", "ma": "57.81", "ma_all_mac": "49.51"},
+      {"scale": "Qwen3-8B", "nat": "46.19", "vggt": "57.03", "ma": "58.58", "ma_all_mac": "49.58"},
+      {"scale": "Qwen3-32B", "nat": "49.76", "vggt": "58.76", "ma": "60.25", "ma_all_mac": "53.49"}
+    ],
+    "metric_rows": [
+      {"task": "object\\_abs\\_distance ($N{=}834$)", "raw_ma": "41.35", "gated": "42.65", "nat32": "43.75", "p": "0.524"},
+      {"task": "room\\_size\\_estimation ($N{=}288$)", "raw_ma": "43.92", "gated": "44.06", "nat32": "56.70", "p": "0.457"},
+      {"task": "object\\_size\\_estimation ($N{=}953$)", "raw_ma": "54.67", "gated": "70.35", "nat32": "71.82", "p": "$\\widehat{p}{=}5.0\\times 10^{-5}$"}
+    ]
+  },
+  "tab_s8_mmsi_ma": [
+    {"model": "Qwen3-VL-4B", "nat": "29.27\\%", "vggt": "\\textbf{36.90\\%}", "ma": "\\textbf{35.65\\%}", "delta": "+6.38", "p": "$5.0\\times 10^{-5}$", "mid_after": false},
+    {"model": "Qwen3-VL-8B", "nat": "29.16\\%", "vggt": "\\textbf{36.10\\%}", "ma": "\\textbf{34.74\\%}", "delta": "+5.58", "p": "$5.0\\times 10^{-5}$", "mid_after": false},
+    {"model": "Qwen3-VL-32B", "nat": "33.03\\%", "vggt": "\\textbf{39.07\\%}", "ma": "\\textbf{38.04\\%}", "delta": "+5.01", "p": "$5.0\\times 10^{-5}$", "mid_after": true},
+    {"model": "Gemma-3-4B", "nat": "25.28\\%", "vggt": "\\textbf{34.17\\%}", "ma": "\\textbf{33.14\\%}", "delta": "+7.86", "p": "$5.0\\times 10^{-5}$", "mid_after": false},
+    {"model": "Gemma-3-12B", "nat": "27.79\\%", "vggt": "\\textbf{34.51\\%}", "ma": "\\textbf{33.49\\%}", "delta": "+5.69", "p": "$5.0\\times 10^{-5}$", "mid_after": false},
+    {"model": "Gemma-3-27B", "nat": "28.02\\%", "vggt": "\\textbf{34.62\\%}", "ma": "\\textbf{34.05\\%}", "delta": "+6.04", "p": "$5.0\\times 10^{-5}$", "mid_after": false}
+  ],
+  "tab_s9_compute": {
+    "components": [
+      ["MMSI-SAT: VGGT-1B (2--6 frames, 444 scenes)", "RTX 4090", "0.270~s/scene (p50: 0.166~s)", "119.7~s", "10,252~MiB"],
+      ["MMSI-SAT: 2D Grounding (Qwen3-VL-4B, 1,189 calls)", "RTX 4090", "0.680~s/call (0.713~s/q)", "809.0~s", "8,704~MiB"],
+      ["MMSI-SAT: 2D Grounding (Gemma-3-4B, 1,189 calls)", "RTX 4090", "1.467~s/call", "1,743.9~s", "8,478~MiB"],
+      ["MMSI-SAT: Native Fallback Direct (Qwen3-VL-4B, 300~q.)", "RTX 4090", "0.105~s/q", "31.6~s", "9,294~MiB"],
+      ["3DSRBench: Native Fallback Direct (Qwen3-VL-32B, 11,686 rows)", "A800-80GB", "0.154~s/row", "1,795.4~s", "63,754~MiB"],
+      ["AST Semantic Compiler (Qwen3-VL-4B, 900~q.)", "A800-80GB", "0.077~s/q", "69.4~s", "--"],
+      ["VSI-Bench: VGGT-1B 16-frame global reconstruction (24v pilot)", "A800-80GB", "0.909~s/vid", "--", "8,832~MiB"],
+      ["VSI-Bench: VGGT-1B 32-frame global (288v)", "A800-80GB", "2.35~s/vid (0.132~s/q)", "675.7~s", "8,852~MiB"],
+      ["VSI-Bench: MapAnything 32-frame global (288v)", "A800-80GB", "2.64~s/vid", "761.2~s", "--"],
+      ["VSI-Bench: 2D Grounding (Qwen3-VL-32B, 278v $\\times$ 16 frames)", "A800-80GB", "1.168~s/frame (18.69~s/vid; 1.013~s/q)", "5,195.8~s", "64,408~MiB"],
+      ["VSI-Bench: Native Fallback Direct ($k{=}16$, Qwen3-VL-32B, 1,678~q.)", "A800-80GB", "0.859~s/q", "1,441.9~s", "64,222~MiB"],
+      ["Quotient $\\mathcal{L}_{\\mathrm{geo}}$ Evaluation + Observability Gates", "CPU only", "$<0.01$~s/q", "$<15$~s", "0~MiB"]
+    ],
+    "totals": [
+      ["\\textbf{MMSI-SAT End-to-End Local (VGGT + 4B Box + CPU Eval)}", "RTX 4090", "\\textbf{0.98~s/q} (comp.~est.; 1.06~s avg., 1.09~s on fb)", "--", "10.0~GiB"],
+      ["\\textbf{VSI-Bench End-to-End Local (VGGT-32 + 32B Box + CPU Eval)}", "A800-80GB", "\\textbf{1.14~s/q} (amort.; 2.00~s w/ $k{=}16$ fb)", "--", "62.9~GiB"]
+    ]
+  },
+  "tab_s10_lodo": [
+    ["ScanNet", "602/58v", "(1, 0)", "60.30\\%", "\\textbf{69.93\\%}", "+9.63", "+9.43", "0.0001"],
+    ["ScanNet++", "535/40v", "(1, 0)", "50.84\\%", "\\textbf{54.02\\%}", "+3.18", "+5.16", "0.0394"],
+    ["ARKitScenes", "541/54v", "(1, 0)", "60.07\\%", "\\textbf{67.47\\%}", "+7.39", "+3.77", "0.207"],
+    ["\\textbf{Pooled LODO OOD}", "1,678/152v", "3/3 (1,0)", "57.21\\%", "\\textbf{64.06\\%}", "\\textbf{+6.85}", "\\textbf{+6.30}", "[+0.38, +9.92]"],
+    ["5-Fold Scene-Disj. CV", "1,678/152v", "5/5 (1,0)", "57.21\\%", "64.06\\%", "+6.85", "+6.30", "In-domain CV"]
+  ],
+  "tab_s11_trackb_decomp": [
+    ["MMSI-SAT Main (300)", "Q8 $\\to$ Q32 (VGGT)", "45.33", "44.67", "132", "2", "4", "0.00", "+0.67", "-1.00", "-0.33", "0.812"],
+    ["MMSI-SAT Ext (810)", "Q8 $\\to$ Q32 (VGGT)", "18.77", "16.67", "121", "14", "31", "+0.12", "+0.37", "-0.62", "-0.12", "0.595"],
+    ["MMSI-SAT Disj. (735)", "Q8 $\\to$ Q32 (VGGT)", "17.55", "15.24", "99", "13", "30", "0.00", "+0.27", "-0.68", "-0.41", "0.797"],
+    ["MMSI-SAT Ext (810)", "G4 Own $\\to$ G27 Own (MA)", "16.54", "18.15", "112", "35", "22", "+0.49", "+1.11", "-0.12", "+1.48", "0.0245"],
+    ["MMSI-SAT Disj. (735)", "G4 Own $\\to$ G27 Own (MA)", "14.97", "17.01", "91", "34", "19", "+0.54", "+1.22", "-0.27", "+1.50", "0.0382"],
+    ["MMSI-SAT Ext (810)", "G4 Own $\\to$ G27 Own (VGGT)", "17.28", "18.27", "119", "29", "21", "+0.25", "+1.36", "-0.37", "+1.23", "0.066"],
+    ["MMSI-SAT Ext (810)", "Q8 Shared $\\to$ G27 Own (VGGT)", "18.77", "18.27", "122", "26", "30", "-0.49", "+0.49", "-0.25", "-0.25", "0.807"],
+    ["VSI Sim(3) (1,678)", "Q8 $F_{16}$ $\\to$ Q32 $F_{16}$", "64.78", "64.96", "875", "215", "212", "+1.43", "+1.25", "-0.60", "+2.09", "0.122"],
+    ["VSI All (5,130)", "Q8 $F_{16}$ $\\to$ Q32 $F_{16}$", "21.19", "21.25", "875", "215", "212", "+0.47", "+0.41", "-0.19", "+0.68", "0.265"]
+  ]
+}

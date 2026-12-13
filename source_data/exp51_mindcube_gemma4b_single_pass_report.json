@@ -1,0 +1,120 @@
+{
+  "benchmark": "MindCube-Tiny (1,050 queries, 124 scenes)",
+  "model": "Gemma-3-4B-IT",
+  "pre_score_seal_sha256": "20cce1a554cd13bee32d40dadbd98a0825b8ae6000ec87859a47d15ebeef2719",
+  "gt_locked_sha256": "4fc304881a51fce7ccf25b88606e0723411857d2adecd416531d3e2787a606fc",
+  "overall_1050": {
+    "n": 1050,
+    "adopted": 452,
+    "n_scenes": 124,
+    "nat_mic": 45.33,
+    "hyb_mic": 55.81,
+    "d_mic": 10.48,
+    "nat_mac": 50.85,
+    "hyb_mac": 65.7,
+    "d_mac": 14.85,
+    "wl": [
+      170,
+      60
+    ],
+    "p2_csf": 1e-05
+  },
+  "adopted_452": {
+    "n": 452,
+    "adopted": 452,
+    "n_scenes": 114,
+    "nat_mic": 60.4,
+    "hyb_mic": 84.73,
+    "d_mic": 24.34,
+    "nat_mac": 58.66,
+    "hyb_mac": 86.29,
+    "d_mac": 27.64,
+    "wl": [
+      170,
+      60
+    ],
+    "p2_csf": 1e-05
+  },
+  "by_op": {
+    "OP_CAM_MOTION": {
+      "n": 274,
+      "adopted": 256,
+      "n_scenes": 111,
+      "nat_mic": 33.21,
+      "hyb_mic": 91.97,
+      "d_mic": 58.76,
+      "nat_mac": 32.76,
+      "hyb_mac": 92.78,
+      "d_mac": 60.02,
+      "wl": [
+        167,
+        6
+      ],
+      "p2_csf": 1e-05
+    },
+    "OP_EGO_TURN_CLOSER": {
+      "n": 153,
+      "adopted": 114,
+      "n_scenes": 46,
+      "nat_mic": 97.39,
+      "hyb_mic": 73.86,
+      "d_mic": -23.53,
+      "nat_mac": 97.46,
+      "hyb_mac": 76.05,
+      "d_mac": -21.41,
+      "wl": [
+        1,
+        37
+      ],
+      "p2_csf": 1e-05
+    },
+    "OP_VIEW_REL_WHAT": {
+      "n": 182,
+      "adopted": 9,
+      "n_scenes": 50,
+      "nat_mic": 18.68,
+      "hyb_mic": 19.23,
+      "d_mic": 0.55,
+      "nat_mac": 18.7,
+      "hyb_mac": 19.1,
+      "d_mac": 0.4,
+      "wl": [
+        2,
+        1
+      ],
+      "p2_csf": 1.0
+    },
+    "OP_VIEW_REL_YESNO": {
+      "n": 87,
+      "adopted": 73,
+      "n_scenes": 54,
+      "nat_mic": 100.0,
+      "hyb_mic": 81.61,
+      "d_mic": -18.39,
+      "nat_mac": 100.0,
+      "hyb_mac": 79.94,
+      "d_mac": -20.06,
+      "wl": [
+        0,
+        16
+      ],
+      "p2_csf": 0.00011
+    },
+    "OUT_OF_SCOPE_OP": {
+      "n": 354,
+      "adopted": 0,
+      "n_scenes": 78,
+      "nat_mic": 32.49,
+      "hyb_mic": 32.49,
+      "d_mic": 0.0,
+      "nat_mac": 29.82,
+      "hyb_mac": 29.82,
+      "d_mac": 0.0,
+      "wl": [
+        0,
+        0
+      ],
+      "p2_csf": 1.0
+    }
+  }
+}
